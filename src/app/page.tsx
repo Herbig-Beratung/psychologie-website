@@ -44,7 +44,7 @@ export default function Home() {
             </div>
 
             {/* Bild */}
-            <div className="mt-10 md:mt-0 flex justify-center md:justify-center flex-1">
+            <div className="hidden md:flex mt-0 justify-center flex-1">
               <Image
                 src="/about-brain.png"
                 alt="MRT-Aufnahmen des Gehirns — Neuropsychologie"
