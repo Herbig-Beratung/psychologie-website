@@ -6,7 +6,6 @@ import { Suspense } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
-import FloatingMpuCta from "@/components/FloatingMpuCta";
 import Providers from "@/app/providers";
 
 const geistSans = Geist({
@@ -19,31 +18,26 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-
-
 const siteUrl = "https://herbig-beratung.de";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Psychologische Beratung Berlin | MPU Beratung & Workshops — Lukas Herbig",
-    template: "%s | Psychologische Beratung Berlin — Lukas Herbig",
+    default:
+      "Fortbildung & Beratung für Pflegeeinrichtungen in Berlin — Lukas Herbig",
+    template: "%s — Lukas Herbig",
   },
   description:
-    "Psychologische Beratung in Berlin: Verkehrspsychologische Begutachtungsvorbereitung, psychische Gefährdungsbeurteilungen und Workshops. Praxis in Berlin Mitte & Neukölln.",
+    "Fortbildung und Beratung für Pflegeeinrichtungen in Berlin: psychische Gesundheit im Team, Gefährdungsbeurteilung nach §5 ArbSchG, neuropsychologisches Wissen für den Pflegealltag.",
   keywords: [
-    "MPU Beratung Berlin",
-    "MPU Vorbereitung Berlin",
-    "Verkehrspsychologische Beratung Berlin",
-    "Psychologische Beratung Berlin",
-    "Psychische Gefährdungsbeurteilung Berlin",
-    "Workshops Resilienz Berlin",
-    "Verkehrspsychologie Berlin",
-    "Klinische Psychologie Berlin",
-    "Systemischer Ansatz",
-    "Lukas Herbig Berlin",
-    "MPU Berlin Kosten",
-    "MPU Berater Berlin",
+    "Fortbildung Pflegeeinrichtungen Berlin",
+    "Psychische Gefährdungsbeurteilung Pflege Berlin",
+    "Neuropsychologie Fortbildung Pflege",
+    "Psychische Belastung Pflegekräfte",
+    "Gefährdungsbeurteilung §5 ArbSchG Pflege",
+    "Demenz Fortbildung Pflegeteam",
+    "Resilienz Pflege Berlin",
+    "Lukas Herbig Psychologe Berlin",
   ],
   icons: {
     icon: "/icon.png",
@@ -53,24 +47,26 @@ export const metadata: Metadata = {
     type: "website",
     locale: "de_DE",
     url: siteUrl,
-    siteName: "Psychologische Beratung Berlin — Lukas Herbig",
-    title: "Psychologische Beratung Berlin | MPU Beratung & Workshops — Lukas Herbig",
+    siteName: "Lukas Herbig — Fortbildung & Beratung für Pflegeeinrichtungen",
+    title:
+      "Fortbildung & Beratung für Pflegeeinrichtungen in Berlin — Lukas Herbig",
     description:
-      "Verkehrspsychologische Begutachtungsvorbereitung in Berlin & Workshops — professionelle psychologische Beratung mit systemischem Ansatz. Praxis in Berlin Mitte & Neukölln.",
+      "Psychische Gesundheit im Team, Gefährdungsbeurteilung und neuropsychologisches Wissen — Fortbildung und Beratung für Pflegeeinrichtungen in Berlin.",
     images: [
       {
         url: `${siteUrl}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Psychologische Beratung — Lukas Herbig",
+        alt: "Lukas Herbig — Fortbildung & Beratung für Pflegeeinrichtungen",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Psychologische Beratung Berlin | MPU Beratung & Workshops — Lukas Herbig",
+    title:
+      "Fortbildung & Beratung für Pflegeeinrichtungen in Berlin — Lukas Herbig",
     description:
-      "Verkehrspsychologische Begutachtungsvorbereitung in Berlin & Workshops — professionelle psychologische Beratung mit systemischem Ansatz.",
+      "Psychische Gesundheit im Team, Gefährdungsbeurteilung und neuropsychologisches Wissen für den Pflegealltag.",
     images: [`${siteUrl}/og-image.png`],
   },
 };
@@ -114,9 +110,9 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              name: "Psychologische Beratung — Lukas Herbig",
+              name: "Lukas Herbig — Fortbildung & Beratung für Pflegeeinrichtungen",
               description:
-                "Psychologische Beratung in Berlin: Verkehrspsychologische Begutachtungsvorbereitung, psychische Gefährdungsbeurteilungen und Workshops.",
+                "Fortbildung und Beratung für Pflegeeinrichtungen in Berlin: psychische Gesundheit im Team, Gefährdungsbeurteilung nach §5 ArbSchG, neuropsychologisches Wissen für den Pflegealltag.",
               url: "https://herbig-beratung.de",
               telephone: "+493098596064",
               email: "kontakt@herbig-beratung.de",
@@ -152,36 +148,40 @@ export default function RootLayout({
               sameAs: [],
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
-                name: "Psychologische Beratungsleistungen",
+                name: "Angebote für Pflegeeinrichtungen",
                 itemListElement: [
                   {
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
-                      name: "MPU Beratung Berlin",
+                      name: "Fortbildung für Pflegeteams",
                       description:
-                        "Verkehrspsychologische Begutachtungsvorbereitung und MPU-Vorbereitung in Berlin. Fahreignungsfragen, Punkteauffälligkeiten, P-Schein. 4–8 Stunden Einzelberatung.",
+                        "Inhouse-Fortbildung: Belastendes gut verarbeiten und psychisch stark bleiben im Pflegealltag.",
                     },
-                    price: "1200",
+                    price: "700",
                     priceCurrency: "EUR",
                   },
                   {
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
-                      name: "Psychische Gefährdungsbeurteilung Berlin",
+                      name: "Psychische Gefährdungsbeurteilung für Pflegeeinrichtungen",
                       description:
-                        "IHK-zertifizierte psychische Gefährdungsbeurteilung für Unternehmen in Berlin nach GDA-Leitlinien.",
+                        "Begleitung der psychischen Gefährdungsbeurteilung nach §5 ArbSchG — Erhebung, Maßnahmen, prüffähige Dokumentation.",
                     },
+                    price: "2500",
+                    priceCurrency: "EUR",
                   },
                   {
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
-                      name: "Psychologische Workshops Berlin",
+                      name: "Neuropsychologische Fortbildung für Pflegeteams",
                       description:
-                        "Workshops für Resilienz, Stressbewältigung und gesunde Führung in Berlin.",
+                        "Verhalten verstehen: Was im Gehirn passiert und was das für die Pflege bedeutet. Demenz, Delir, herausforderndes Verhalten.",
                     },
+                    price: "700",
+                    priceCurrency: "EUR",
                   },
                 ],
               },
@@ -197,7 +197,6 @@ export default function RootLayout({
             <Header />
             <main className="min-h-screen">{children}</main>
             <Footer />
-            <FloatingMpuCta />
             <CookieBanner />
           </Providers>
         </Suspense>

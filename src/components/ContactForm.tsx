@@ -102,22 +102,10 @@ export default function ContactForm() {
           <label htmlFor="subject" className="block text-sm font-medium text-foreground mb-2">Betreff *</label>
           <select id="subject" name="subject" required className="w-full px-4 py-2.5 md:py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary transition-colors">
             <option value="">Bitte wählen...</option>
-            <option value="mpu">MPU Beratung</option>
-            <option value="mentalhealth">Mentale Gesundheit & Leistungsfähigkeit</option>
-            <option value="unternehmen">Psychologie in Unternehmen</option>
-            <optgroup label="Workshops — Privatpersonen">
-              <option value="workshop-resilienz-stressbewaeltigung">Workshop: Resilienz & Stressbewältigung</option>
-              <option value="workshop-mentale-leistungsfaehigkeit">Workshop: Mentale Leistungsfähigkeit</option>
-              <option value="workshop-emotionale-intelligenz">Workshop: Emotionale Intelligenz & Beziehungsdynamiken</option>
-              <option value="workshop-selbstwert-identitaet">Workshop: Selbstwert & Identität</option>
-            </optgroup>
-            <optgroup label="Workshops — Unternehmen">
-              <option value="workshop-gesunde-fuehrung">Workshop: Gesunde Führung</option>
-              <option value="workshop-resilienz-mitarbeitende">Workshop: Resilienz & Stressmanagement für Mitarbeitende</option>
-              <option value="workshop-change-resilienz">Workshop: Change & Resilienz für Organisationen</option>
-              <option value="workshop-mentale-gesundheit-praevention">Workshop: Mentale Gesundheit & Prävention</option>
-            </optgroup>
-            <option value="erstgespraech">Allgemeines Erstgespräch</option>
+            <option value="team">Fortbildung: Ihr Team</option>
+            <option value="organisation">Gefährdungsbeurteilung: Ihre Organisation</option>
+            <option value="neuropsychologie">Fortbildung: Neuropsychologie</option>
+            <option value="vorgespraech">Kostenloses Vorgespräch</option>
             <option value="sonstiges">Sonstiges</option>
           </select>
         </div>

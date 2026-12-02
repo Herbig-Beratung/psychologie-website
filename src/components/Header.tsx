@@ -8,14 +8,16 @@ import { useState } from "react";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "Über mich" },
-  { href: "/services", label: "Leistungen" },
-  { href: "/workshops", label: "Workshops" },
+  { href: "/angebote", label: "Angebote" },
   { href: "/contact", label: "Kontakt" },
 ];
 
 export default function Header() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const isActive = (href: string) =>
+    pathname === href || (href !== "/" && pathname.startsWith(href));
 
   return (
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
@@ -30,10 +32,10 @@ export default function Header() {
           />
           <div className="flex flex-col">
             <span className="text-base sm:text-xl font-semibold text-primary-dark tracking-tight">
-              Psychologische Beratung
+              Herbig Beratung
             </span>
             <span className="text-[10px] sm:text-xs text-muted tracking-wide uppercase">
-              Lukas Herbig
+              Lukas Herbig · Psychologe
             </span>
           </div>
         </Link>
@@ -44,7 +46,7 @@ export default function Header() {
               <Link
                 href={link.href}
                 className={`text-sm font-medium transition-colors duration-200 hover:text-primary ${
-                  pathname === link.href
+                  isActive(link.href)
                     ? "text-primary border-b-2 border-secondary pb-0.5"
                     : "text-muted"
                 }`}
@@ -59,7 +61,7 @@ export default function Header() {
           href="/contact"
           className="hidden md:inline-flex items-center px-5 py-2.5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200"
         >
-          Kontakt aufnehmen
+          Vorgespräch vereinbaren
         </Link>
 
         <button
@@ -67,9 +69,21 @@ export default function Header() {
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label="Menü öffnen"
         >
-          <span className={`block w-6 h-0.5 bg-foreground transition-transform duration-200 ${mobileMenuOpen ? "rotate-45 translate-y-2" : ""}`} />
-          <span className={`block w-6 h-0.5 bg-foreground transition-opacity duration-200 ${mobileMenuOpen ? "opacity-0" : ""}`} />
-          <span className={`block w-6 h-0.5 bg-foreground transition-transform duration-200 ${mobileMenuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
+          <span
+            className={`block w-6 h-0.5 bg-foreground transition-transform duration-200 ${
+              mobileMenuOpen ? "rotate-45 translate-y-2" : ""
+            }`}
+          />
+          <span
+            className={`block w-6 h-0.5 bg-foreground transition-opacity duration-200 ${
+              mobileMenuOpen ? "opacity-0" : ""
+            }`}
+          />
+          <span
+            className={`block w-6 h-0.5 bg-foreground transition-transform duration-200 ${
+              mobileMenuOpen ? "-rotate-45 -translate-y-2" : ""
+            }`}
+          />
         </button>
       </nav>
 
@@ -82,7 +96,7 @@ export default function Header() {
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`block text-base font-medium transition-colors duration-200 ${
-                    pathname === link.href ? "text-primary" : "text-muted"
+                    isActive(link.href) ? "text-primary" : "text-muted"
                   }`}
                 >
                   {link.label}
@@ -95,7 +109,7 @@ export default function Header() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="inline-flex items-center px-5 py-2.5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200"
               >
-                Kontakt aufnehmen
+                Vorgespräch vereinbaren
               </Link>
             </li>
           </ul>
