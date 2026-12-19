@@ -99,12 +99,25 @@ export default function ContactForm() {
           <input type="tel" id="phone" name="phone" className="w-full px-4 py-2.5 md:py-3 rounded-lg border border-border bg-background text-foreground placeholder:text-muted/50 focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary transition-colors" placeholder="+49 ..." />
         </div>
         <div>
+          <label htmlFor="anliegen" className="block text-sm font-medium text-foreground mb-2">Anliegen *</label>
+          <select id="anliegen" name="anliegen" required className="w-full px-4 py-2.5 md:py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary transition-colors">
+            <option value="">Bitte wählen...</option>
+            <option value="neuropsychologie">Neuropsychologie / Pflegeeinrichtungen</option>
+            <option value="verkehrspsychologie">Verkehrspsychologie</option>
+            <option value="gutachten">Gutachten</option>
+            <option value="sonstiges">Sonstiges</option>
+          </select>
+        </div>
+        <div>
           <label htmlFor="subject" className="block text-sm font-medium text-foreground mb-2">Betreff *</label>
           <select id="subject" name="subject" required className="w-full px-4 py-2.5 md:py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-secondary/30 focus:border-secondary transition-colors">
             <option value="">Bitte wählen...</option>
-            <option value="team">Fortbildung: Ihr Team</option>
-            <option value="organisation">Gefährdungsbeurteilung: Ihre Organisation</option>
-            <option value="neuropsychologie">Fortbildung: Neuropsychologie</option>
+            <option value="bewohner">Seminar: Verhalten verstehen (Bewohner/Patienten)</option>
+            <option value="team">Seminar: Belastendes gut verarbeiten (Team)</option>
+            <option value="impulsvortrag">Impulsvortrag</option>
+            <option value="fallbesprechung">Neuropsychologische Fallbesprechung</option>
+            <option value="gbu">Gefährdungsbeurteilung psychischer Belastung</option>
+            <option value="kombination">Kombination / Jahrespaket</option>
             <option value="vorgespraech">Kostenloses Vorgespräch</option>
             <option value="sonstiges">Sonstiges</option>
           </select>

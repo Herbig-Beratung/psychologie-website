@@ -13,9 +13,8 @@ export default function Footer() {
               Lukas Herbig · Psychologe M.&thinsp;Sc.
             </p>
             <p className="text-white/70 text-sm leading-relaxed">
-              Fortbildung und Beratung für Pflegeeinrichtungen in Berlin —
-              psychische Gesundheit, Gefährdungsbeurteilung und
-              neuropsychologisches Wissen für den Pflegealltag.
+              Psychologische Beratung, Fortbildung und Gutachten in Berlin –
+              Neuropsychologie und Verkehrspsychologie.
             </p>
           </div>
 
@@ -25,13 +24,12 @@ export default function Footer() {
               {[
                 { href: "/", label: "Home" },
                 { href: "/about", label: "Über mich" },
-                { href: "/angebote", label: "Angebote" },
                 { href: "/contact", label: "Kontakt" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-white/70 text-sm hover:text-secondary transition-colors duration-200"
+                    className="text-white/70 text-sm hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 rounded"
                   >
                     {link.label}
                   </Link>
@@ -41,17 +39,17 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-lg font-semibold mb-4">Angebote</h3>
+            <h3 className="text-lg font-semibold mb-4">Leistungen</h3>
             <ul className="space-y-2">
               {[
-                { href: "/angebote#team", label: "Ihr Team" },
-                { href: "/angebote#organisation", label: "Ihre Organisation" },
-                { href: "/angebote#neuropsychologie", label: "Neuropsychologie" },
+                { href: "/neuropsychologie", label: "Neuropsychologische Themen" },
+                { href: "/verkehrspsychologie", label: "Verkehrspsychologische Themen" },
+                { href: "/gutachten", label: "Gutachten" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-white/70 text-sm hover:text-secondary transition-colors duration-200"
+                    className="text-white/70 text-sm hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 rounded"
                   >
                     {link.label}
                   </Link>
@@ -69,6 +67,7 @@ export default function Footer() {
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
+                  aria-hidden="true"
                 >
                   <path
                     strokeLinecap="round"
@@ -91,6 +90,7 @@ export default function Footer() {
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
+                  aria-hidden="true"
                 >
                   <path
                     strokeLinecap="round"
@@ -107,6 +107,7 @@ export default function Footer() {
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
+                  aria-hidden="true"
                 >
                   <path
                     strokeLinecap="round"

@@ -24,19 +24,16 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "Fortbildung & Beratung für Pflegeeinrichtungen in Berlin — Lukas Herbig",
-    template: "%s — Lukas Herbig",
+      "Lukas Herbig – Psychologische Beratung in Berlin | Neuropsychologie, Verkehrspsychologie, Gutachten",
+    template: "%s — Herbig Beratung",
   },
   description:
-    "Fortbildung und Beratung für Pflegeeinrichtungen in Berlin: psychische Gesundheit im Team, Gefährdungsbeurteilung nach §5 ArbSchG, neuropsychologisches Wissen für den Pflegealltag.",
+    "Psychologische Beratung in Berlin: Neuropsychologie, Verkehrspsychologie und Gutachten. Fachlich fundiert, verständlich erklärt und aus der klinischen Praxis.",
   keywords: [
-    "Fortbildung Pflegeeinrichtungen Berlin",
-    "Psychische Gefährdungsbeurteilung Pflege Berlin",
-    "Neuropsychologie Fortbildung Pflege",
-    "Psychische Belastung Pflegekräfte",
-    "Gefährdungsbeurteilung §5 ArbSchG Pflege",
-    "Demenz Fortbildung Pflegeteam",
-    "Resilienz Pflege Berlin",
+    "Psychologische Beratung Berlin",
+    "Neuropsychologie Berlin",
+    "Verkehrspsychologie Berlin",
+    "Gutachten Psychologie Berlin",
     "Lukas Herbig Psychologe Berlin",
   ],
   icons: {
@@ -47,26 +44,26 @@ export const metadata: Metadata = {
     type: "website",
     locale: "de_DE",
     url: siteUrl,
-    siteName: "Lukas Herbig — Fortbildung & Beratung für Pflegeeinrichtungen",
+    siteName: "Herbig Beratung — Psychologische Beratung in Berlin",
     title:
-      "Fortbildung & Beratung für Pflegeeinrichtungen in Berlin — Lukas Herbig",
+      "Lukas Herbig – Psychologische Beratung in Berlin | Neuropsychologie, Verkehrspsychologie, Gutachten",
     description:
-      "Psychische Gesundheit im Team, Gefährdungsbeurteilung und neuropsychologisches Wissen — Fortbildung und Beratung für Pflegeeinrichtungen in Berlin.",
+      "Psychologische Beratung in Berlin: Neuropsychologie, Verkehrspsychologie und Gutachten. Fachlich fundiert, verständlich erklärt und aus der klinischen Praxis.",
     images: [
       {
         url: `${siteUrl}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Lukas Herbig — Fortbildung & Beratung für Pflegeeinrichtungen",
+        alt: "Herbig Beratung — Psychologische Beratung in Berlin",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "Fortbildung & Beratung für Pflegeeinrichtungen in Berlin — Lukas Herbig",
+      "Lukas Herbig – Psychologische Beratung in Berlin | Neuropsychologie, Verkehrspsychologie, Gutachten",
     description:
-      "Psychische Gesundheit im Team, Gefährdungsbeurteilung und neuropsychologisches Wissen für den Pflegealltag.",
+      "Psychologische Beratung in Berlin: Neuropsychologie, Verkehrspsychologie und Gutachten. Fachlich fundiert, verständlich erklärt und aus der klinischen Praxis.",
     images: [`${siteUrl}/og-image.png`],
   },
 };
@@ -110,9 +107,9 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              name: "Lukas Herbig — Fortbildung & Beratung für Pflegeeinrichtungen",
+              name: "Herbig Beratung \u2014 Psychologische Beratung in Berlin",
               description:
-                "Fortbildung und Beratung für Pflegeeinrichtungen in Berlin: psychische Gesundheit im Team, Gefährdungsbeurteilung nach §5 ArbSchG, neuropsychologisches Wissen für den Pflegealltag.",
+                "Psychologische Beratung, Fortbildung und Gutachten in Berlin \u2013 Neuropsychologie und Verkehrspsychologie.",
               url: "https://herbig-beratung.de",
               telephone: "+493098596064",
               email: "kontakt@herbig-beratung.de",
@@ -148,15 +145,15 @@ export default function RootLayout({
               sameAs: [],
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
-                name: "Angebote für Pflegeeinrichtungen",
+                name: "Leistungen",
                 itemListElement: [
                   {
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
-                      name: "Fortbildung für Pflegeteams",
+                      name: "Verhalten verstehen \u2014 Seminar f\u00FCr Pflege- und Betreuungskr\u00E4fte",
                       description:
-                        "Inhouse-Fortbildung: Belastendes gut verarbeiten und psychisch stark bleiben im Pflegealltag.",
+                        "Inhouse-Fortbildung: Was im Gehirn passiert und was das f\u00FCr die Pflege bedeutet. Demenz, Delir, herausforderndes Verhalten, Hirnscha\u0308digung.",
                     },
                     price: "700",
                     priceCurrency: "EUR",
@@ -165,22 +162,33 @@ export default function RootLayout({
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
-                      name: "Psychische Gefährdungsbeurteilung für Pflegeeinrichtungen",
+                      name: "Belastendes gut verarbeiten \u2014 Seminar f\u00FCr Pflegeteams",
                       description:
-                        "Begleitung der psychischen Gefährdungsbeurteilung nach §5 ArbSchG — Erhebung, Maßnahmen, prüffähige Dokumentation.",
+                        "Inhouse-Fortbildung: Psychisch stark bleiben im Pflegealltag. Belastung verstehen, verarbeiten, sich gegenseitig st\u00FCtzen.",
                     },
-                    price: "2500",
+                    price: "700",
                     priceCurrency: "EUR",
                   },
                   {
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
-                      name: "Neuropsychologische Fortbildung für Pflegeteams",
+                      name: "Impulsvortrag & Neuropsychologische Fallbesprechung",
                       description:
-                        "Verhalten verstehen: Was im Gehirn passiert und was das für die Pflege bedeutet. Demenz, Delir, herausforderndes Verhalten.",
+                        "Kurzer Einstieg in der Teambesprechung oder regelm\u00E4\u00DFige Fallbesprechung mit dem Pflegeteam.",
                     },
-                    price: "700",
+                    price: "220",
+                    priceCurrency: "EUR",
+                  },
+                  {
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
+                      name: "Gef\u00E4hrdungsbeurteilung psychischer Belastung",
+                      description:
+                        "Begleitung der psychischen Gef\u00E4hrdungsbeurteilung nach \u00A75 ArbSchG \u2014 vom GBU-Check bis zum pr\u00FCff\u00E4higen Ma\u00DFnahmenplan.",
+                    },
+                    price: "750",
                     priceCurrency: "EUR",
                   },
                 ],

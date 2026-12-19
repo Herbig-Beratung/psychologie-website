@@ -16,17 +16,26 @@ export async function sendContactEmail(
   const lastName = formData.get("lastName") as string;
   const email = formData.get("email") as string;
   const phone = (formData.get("phone") as string) || "Nicht angegeben";
+  const anliegen = formData.get("anliegen") as string;
   const subject = formData.get("subject") as string;
   const message = formData.get("message") as string;
   const privacy = formData.get("privacy");
 
   // Validate required fields
-  if (!firstName || !lastName || !email || !subject || !message || !privacy) {
+  if (!firstName || !lastName || !email || !anliegen || !subject || !message || !privacy) {
     return {
       success: false,
       error: "Bitte füllen Sie alle Pflichtfelder aus.",
     };
   }
+
+  const anliegenLabels: Record<string, string> = {
+    neuropsychologie: "Neuropsychologie / Pflegeeinrichtungen",
+    verkehrspsychologie: "Verkehrspsychologie",
+    gutachten: "Gutachten",
+    sonstiges: "Sonstiges",
+  };
+  const anliegenLabel = anliegenLabels[anliegen] || anliegen;
 
   // Map subject values to readable labels
   const subjectLabels: Record<string, string> = {
@@ -49,6 +58,13 @@ export async function sendContactEmail(
       "Workshop: Mentale Gesundheit & Prävention",
     erstgespraech: "Allgemeines Erstgespräch",
     sonstiges: "Sonstiges",
+    bewohner: "Seminar: Verhalten verstehen (Bewohner/Patienten)",
+    team: "Seminar: Belastendes gut verarbeiten (Team)",
+    impulsvortrag: "Impulsvortrag",
+    fallbesprechung: "Neuropsychologische Fallbesprechung",
+    gbu: "Gefährdungsbeurteilung psychischer Belastung",
+    kombination: "Kombination / Jahrespaket",
+    vorgespraech: "Kostenloses Vorgespräch",
   };
 
   const subjectLabel = subjectLabels[subject] || subject;
@@ -79,6 +95,10 @@ export async function sendContactEmail(
               <td style="padding: 8px 12px;">${phone}</td>
             </tr>
             <tr style="background: #f9f9f6;">
+              <td style="padding: 8px 12px; font-weight: bold; color: #555;">Anliegen</td>
+              <td style="padding: 8px 12px;">${anliegenLabel}</td>
+            </tr>
+            <tr>
               <td style="padding: 8px 12px; font-weight: bold; color: #555;">Betreff</td>
               <td style="padding: 8px 12px;">${subjectLabel}</td>
             </tr>
