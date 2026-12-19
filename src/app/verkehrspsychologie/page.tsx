@@ -166,11 +166,6 @@ export default function VerkehrspsychologiePage() {
                   <p className="text-xs text-muted mt-1 leading-relaxed">
                     {angebot.vat}
                   </p>
-                  {angebot.note && (
-                    <p className="text-xs text-muted mt-2 leading-relaxed">
-                      {angebot.note}
-                    </p>
-                  )}
                 </div>
               </article>
             ))}
