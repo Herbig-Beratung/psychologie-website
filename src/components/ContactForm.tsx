@@ -118,7 +118,7 @@ export default function ContactForm() {
             <option value="fallbesprechung">Neuropsychologische Fallbesprechung</option>
             <option value="gbu">Gefährdungsbeurteilung psychischer Belastung</option>
             <option value="kombination">Kombination / Jahrespaket</option>
-            <option value="vorgespraech">Kostenloses Vorgespräch</option>
+            <option value="vorgespraech">Kostenloses Erstgespräch</option>
             <option value="sonstiges">Sonstiges</option>
           </select>
         </div>

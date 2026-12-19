@@ -143,7 +143,7 @@ export default function AboutPage() {
           </h2>
           <p className="text-muted text-sm md:text-base mb-6 md:mb-8">
             Ich freue mich darauf, von Ihnen zu hören. Vereinbaren Sie ein
-            kostenloses Vorgespräch.
+            kostenloses Erstgespräch.
           </p>
           <Link
             href="/contact"

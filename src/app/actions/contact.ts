@@ -64,7 +64,7 @@ export async function sendContactEmail(
     fallbesprechung: "Neuropsychologische Fallbesprechung",
     gbu: "Gefährdungsbeurteilung psychischer Belastung",
     kombination: "Kombination / Jahrespaket",
-    vorgespraech: "Kostenloses Vorgespräch",
+    vorgespraech: "Kostenloses Erstgespräch",
   };
 
   const subjectLabel = subjectLabels[subject] || subject;

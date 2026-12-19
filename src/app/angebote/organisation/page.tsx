@@ -158,7 +158,7 @@ export default function OrganisationPage() {
             Lassen Sie uns starten
           </h2>
           <p className="text-white/80 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8 max-w-xl mx-auto">
-            In einem kurzen Vorgespräch klären wir Umfang, Zeitrahmen und das
+            In einem kurzen Erstgespräch klären wir Umfang, Zeitrahmen und das
             passende Vorgehen für Ihre Einrichtung.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -166,7 +166,7 @@ export default function OrganisationPage() {
               href="/contact"
               className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-3.5 bg-secondary text-white font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200 text-sm sm:text-base"
             >
-              Vorgespräch vereinbaren
+              Erstgespräch vereinbaren
             </Link>
             <a
               href="tel:03098596064"

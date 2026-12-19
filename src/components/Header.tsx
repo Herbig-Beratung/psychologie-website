@@ -161,12 +161,12 @@ export default function Header() {
           href="/contact"
           className="hidden md:inline-flex items-center px-5 py-2.5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/40"
         >
-          Vorgespräch vereinbaren
+          Erstgespräch vereinbaren
         </Link>
 
         <button
           type="button"
-          className="md:hidden flex flex-col gap-1.5 p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/40 rounded"
+          className="md:hidden flex flex-col justify-center gap-1.5 min-h-11 min-w-11 p-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/40 rounded"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label={mobileMenuOpen ? "Menü schließen" : "Menü öffnen"}
           aria-expanded={mobileMenuOpen}
@@ -195,7 +195,7 @@ export default function Header() {
             <li>
               <Link
                 href="/"
-                className={`block text-base font-medium transition-colors duration-200 ${
+                className={`flex items-center min-h-11 text-base font-medium transition-colors duration-200 ${
                   pathname === "/" ? "text-primary" : "text-muted"
                 }`}
               >
@@ -205,7 +205,7 @@ export default function Header() {
             <li>
               <button
                 type="button"
-                className={`flex w-full items-center justify-between text-base font-medium transition-colors duration-200 ${
+                className={`flex w-full min-h-11 items-center justify-between text-base font-medium transition-colors duration-200 ${
                   servicesActive ? "text-primary" : "text-muted"
                 }`}
                 aria-expanded={mobileServicesOpen}
@@ -228,7 +228,7 @@ export default function Header() {
                     <li key={link.href}>
                       <Link
                         href={link.href}
-                        className={`block text-sm font-medium ${
+                        className={`flex items-center min-h-11 text-sm font-medium ${
                           isActive(link.href) ? "text-primary" : "text-muted"
                         }`}
                       >
@@ -242,7 +242,7 @@ export default function Header() {
             <li>
               <Link
                 href="/about"
-                className={`block text-base font-medium transition-colors duration-200 ${
+                className={`flex items-center min-h-11 text-base font-medium transition-colors duration-200 ${
                   isActive("/about") ? "text-primary" : "text-muted"
                 }`}
               >
@@ -252,7 +252,7 @@ export default function Header() {
             <li>
               <Link
                 href="/contact"
-                className={`block text-base font-medium transition-colors duration-200 ${
+                className={`flex items-center min-h-11 text-base font-medium transition-colors duration-200 ${
                   isActive("/contact") ? "text-primary" : "text-muted"
                 }`}
               >
@@ -264,7 +264,7 @@ export default function Header() {
                 href="/contact"
                 className="inline-flex items-center px-5 py-2.5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200"
               >
-                Vorgespräch vereinbaren
+                Erstgespräch vereinbaren
               </Link>
             </li>
           </ul>

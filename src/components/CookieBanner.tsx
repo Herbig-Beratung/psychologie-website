@@ -50,27 +50,30 @@ export default function CookieBanner() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 p-3 sm:p-6 animate-fade-in-up">
-      <div className="max-w-3xl mx-auto bg-card border border-border rounded-2xl shadow-xl p-4 sm:p-6">
-        <div className="mb-3 sm:mb-4">
-          <p className="text-sm text-foreground font-medium mb-1 sm:mb-2">Cookie-Einstellungen</p>
-          <p className="text-xs text-muted leading-relaxed">
-            Diese Website verwendet technisch notwendige Cookies sowie optionale Analyse-Cookies, um die Nutzung der Website zu verstehen und zu verbessern. Weitere Informationen finden Sie in der{" "}
-            <Link href="/datenschutz" className="text-secondary hover:text-secondary/80 underline transition-colors">
-              Datenschutzerklärung
-            </Link>.
-          </p>
-        </div>
-        <div className="flex flex-col sm:flex-row gap-3">
+    <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-card/95 backdrop-blur-md">
+      <div className="max-w-6xl mx-auto px-4 py-3 max-h-[25vh] overflow-hidden flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:max-h-none sm:py-3">
+        <p className="text-xs text-muted leading-snug line-clamp-2 sm:line-clamp-none">
+          Notwendige Cookies und optionale Analyse-Cookies. Mehr in der{" "}
+          <Link
+            href="/datenschutz"
+            className="text-secondary hover:text-secondary/80 underline"
+          >
+            Datenschutzerklärung
+          </Link>
+          .
+        </p>
+        <div className="grid grid-cols-2 gap-2 shrink-0 sm:flex">
           <button
+            type="button"
             onClick={acceptAll}
-            className="px-6 py-2.5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200"
+            className="min-h-11 px-3 sm:px-5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200"
           >
             Alle akzeptieren
           </button>
           <button
+            type="button"
             onClick={acceptNecessary}
-            className="px-6 py-2.5 border border-border text-foreground text-sm font-medium rounded-lg hover:bg-background transition-colors duration-200"
+            className="min-h-11 px-3 sm:px-5 bg-secondary text-white text-sm font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200"
           >
             Nur notwendige
           </button>

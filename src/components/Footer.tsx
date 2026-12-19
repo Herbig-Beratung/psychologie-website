@@ -3,8 +3,8 @@ import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="bg-primary-dark text-white">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 py-10 md:py-16">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 py-8 md:py-16">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-12">
           <div>
             <h3 className="text-lg font-semibold mb-2">
               Herbig Beratung
@@ -20,7 +20,7 @@ export default function Footer() {
 
           <div>
             <h3 className="text-lg font-semibold mb-4">Navigation</h3>
-            <ul className="space-y-2">
+            <ul className="space-y-1">
               {[
                 { href: "/", label: "Home" },
                 { href: "/about", label: "Über mich" },
@@ -29,7 +29,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-white/70 text-sm hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 rounded"
+                    className="inline-flex items-center min-h-11 text-white/70 text-sm hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 rounded"
                   >
                     {link.label}
                   </Link>
@@ -40,7 +40,7 @@ export default function Footer() {
 
           <div>
             <h3 className="text-lg font-semibold mb-4">Leistungen</h3>
-            <ul className="space-y-2">
+            <ul className="space-y-1">
               {[
                 { href: "/neuropsychologie", label: "Neuropsychologische Themen" },
                 { href: "/verkehrspsychologie", label: "Verkehrspsychologische Themen" },
@@ -49,7 +49,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-white/70 text-sm hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 rounded"
+                    className="inline-flex items-center min-h-11 text-white/70 text-sm hover:text-secondary transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 rounded"
                   >
                     {link.label}
                   </Link>
@@ -122,21 +122,21 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-white/20 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="mt-6 md:mt-12 pt-4 md:pt-8 border-t border-white/20 flex flex-col md:flex-row items-center justify-between gap-3">
           <p className="text-xs text-white/50">
             &copy; {new Date().getFullYear()} Herbig Beratung. Alle Rechte
             vorbehalten.
           </p>
-          <div className="flex gap-6">
+          <div className="flex gap-4">
             <Link
               href="/impressum"
-              className="text-xs text-white/50 hover:text-white/80 transition-colors"
+              className="inline-flex items-center min-h-11 px-1 text-xs text-white/50 hover:text-white/80 transition-colors"
             >
               Impressum
             </Link>
             <Link
               href="/datenschutz"
-              className="text-xs text-white/50 hover:text-white/80 transition-colors"
+              className="inline-flex items-center min-h-11 px-1 text-xs text-white/50 hover:text-white/80 transition-colors"
             >
               Datenschutz
             </Link>

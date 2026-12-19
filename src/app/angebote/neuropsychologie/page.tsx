@@ -173,7 +173,7 @@ export default function NeuropsychologiePage() {
             Passend für Ihre Einrichtung?
           </h2>
           <p className="text-white/80 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8 max-w-xl mx-auto">
-            In einem kurzen Vorgespräch klären wir, welcher Schwerpunkt zu Ihrem
+            In einem kurzen Erstgespräch klären wir, welcher Schwerpunkt zu Ihrem
             Team passt und wie die Fortbildung am besten in Ihren Alltag
             integriert werden kann.
           </p>
@@ -182,7 +182,7 @@ export default function NeuropsychologiePage() {
               href="/contact"
               className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-3.5 bg-secondary text-white font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200 text-sm sm:text-base"
             >
-              Vorgespräch vereinbaren
+              Erstgespräch vereinbaren
             </Link>
             <a
               href="tel:03098596064"

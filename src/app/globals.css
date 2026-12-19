@@ -49,6 +49,28 @@ body {
   outline-offset: 2px;
 }
 
+@media (max-width: 767px) {
+  h1 {
+    font-size: 31px !important;
+    line-height: 1.2 !important;
+  }
+
+  h2 {
+    font-size: 25px !important;
+    line-height: 1.25 !important;
+  }
+
+  a,
+  button {
+    min-height: 44px;
+  }
+
+  p a,
+  label a {
+    min-height: 0;
+  }
+}
+
 @keyframes fadeInUp {
   from {
     opacity: 0;

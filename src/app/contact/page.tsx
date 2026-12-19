@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Kontakt — Lukas Herbig, Fortbildung & Beratung für Pflegeeinrichtungen",
   description:
-    "Vereinbaren Sie ein kostenloses Vorgespräch: 20 Minuten, telefonisch oder online. Fortbildung und Beratung für Pflegeeinrichtungen in Berlin.",
+    "Vereinbaren Sie ein kostenloses Erstgespräch: 20 Minuten, telefonisch oder online. Fortbildung und Beratung für Pflegeeinrichtungen in Berlin.",
 };
 
 export default function ContactPage() {
@@ -41,14 +41,14 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Vorgespräch-Hinweis */}
+      {/* Erstgespräch-Hinweis */}
       <section className="py-8 sm:py-10 bg-card border-b border-border">
         <div className="max-w-3xl mx-auto px-5 sm:px-6 text-center">
           <div className="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-4 py-2 rounded-full text-sm font-medium mb-3">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            Kostenloses Vorgespräch
+            Kostenloses Erstgespräch
           </div>
           <p className="text-sm sm:text-base text-muted leading-relaxed">
             20 Minuten, telefonisch oder per Video. Ich höre mir Ihre Situation

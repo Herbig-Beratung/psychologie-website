@@ -25,7 +25,6 @@ const angebote = [
     ],
     price: "250 €",
     vat: "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.",
-    note: "Ob und wie das Gericht die Teilnahme berücksichtigt, liegt allein in dessen Ermessen.",
   },
   {
     number: "02",
@@ -179,37 +178,6 @@ export default function VerkehrspsychologiePage() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 md:py-20 bg-card">
-        <div className="max-w-3xl mx-auto px-5 sm:px-6">
-          <div className="rounded-2xl border border-secondary/20 bg-secondary-light p-6 sm:p-8 md:p-10 text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">
-              Erst sprechen, dann entscheiden
-            </h2>
-            <p className="text-sm sm:text-base text-muted leading-relaxed mb-6">
-              In einem kostenfreien und unverbindlichen Erstgespräch von 20
-              Minuten schauen wir uns Ihre Situation gemeinsam an. Ich sage
-              Ihnen ehrlich, welches Angebot sinnvoll ist – und auch, wenn Sie
-              gerade noch keine Vorbereitung brauchen.
-            </p>
-            <ul className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-2 sm:gap-4 mb-6 text-sm text-foreground">
-              <li>Kostenlos und unverbindlich</li>
-              <li className="hidden sm:block text-secondary" aria-hidden="true">·</li>
-              <li>Telefonisch oder per Video</li>
-              <li className="hidden sm:block text-secondary" aria-hidden="true">·</li>
-              <li>
-                <Placeholder>[Rückmeldung innerhalb von 48 Stunden]</Placeholder>
-              </li>
-            </ul>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center px-8 py-3.5 bg-secondary text-white font-medium rounded-lg hover:bg-secondary/90 transition-colors duration-200 text-sm sm:text-base"
-            >
-              Erstgespräch vereinbaren
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <section className="py-12 sm:py-16 md:py-20 bg-background">
         <div className="max-w-5xl mx-auto px-5 sm:px-6">
           <p className="text-secondary text-xs font-semibold uppercase tracking-wider mb-2">
@@ -259,7 +227,7 @@ export default function VerkehrspsychologiePage() {
               </svg>
               <span>
                 <strong className="text-foreground">
-                  Seit <Placeholder>[Jahr]</Placeholder> in der
+                  Seit 2024 in der
                   verkehrspsychologischen Beratung tätig
                 </strong>
               </span>
@@ -353,7 +321,11 @@ export default function VerkehrspsychologiePage() {
             Bereit für den ersten Schritt?
           </h2>
           <p className="text-white/80 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8 max-w-xl mx-auto">
-            Je früher Sie anfangen, desto mehr Spielraum haben Sie bei Nachweisen und Zeitplanung. Vereinbaren Sie jetzt Ihr kostenloses Erstgespräch.
+            In einem kostenfreien und unverbindlichen Erstgespräch von 20
+            Minuten schauen wir uns Ihre Situation gemeinsam an. Ich sage Ihnen
+            ehrlich, welches Angebot sinnvoll ist – und auch, wenn Sie gerade
+            noch keine Vorbereitung brauchen. Kostenlos und unverbindlich,
+            telefonisch oder per Video. Rückmeldung innerhalb von 48 Stunden.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
